@@ -29,23 +29,25 @@ body {
 .logo{
     display: flex;
     align-items: center;
-    gap: 15px;
-    margin-left: 51px;
-    /* justify-content: center; */
+    justify-content: center;
+    margin-bottom: 30px;
 }
 
 .logo-text{
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: flex-start;
     justify-content: center;
 }
 
-/* Logo */
+.logo-text h2,
+.logo-text p {
+    white-space: nowrap;
+}
 .logo img {
     width: 70px;
     height: 43px;
-    margin-bottom: 20px;
+    margin-right: 15px;
 }
 
 
@@ -53,12 +55,15 @@ body {
 .logo h2 {
     color: #1f6fd8;
     font-weight: 600;
+    white-space: nowrap;
+    line-height: 1.2;
 }
 
 .logo p {
     color: #666;
     font-size: 14px;
-    margin-bottom: 25px;
+    white-space: nowrap;
+    margin: 0;
 }
 
 /* Form */
