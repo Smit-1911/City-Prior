@@ -9,6 +9,13 @@ header {
     box-shadow: 0 4px 10px rgba(0,0,0,0.05);
 }
 
+.logo-link {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    align-items: center;
+}
+
 .logo {
     display: flex;
     align-items: center;

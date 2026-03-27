@@ -6,21 +6,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>City Prioritization Complaint System</title>
 <link rel="stylesheet" href="{% static 'userform/track_complaint.css' %}">
+<link rel="stylesheet" href="{% static 'userform/navbar.css' %}">
+<link rel="stylesheet" href="{% static 'userform/footer.css' %}">
 </head>
 <body>
+
+{% include 'userform/navbar.html' %}
 
 <div class="wrapper">
 
     <!-- Header -->
     <div class="top-bar">
-        <div class="logo-section">
-            <img src="{% static 'userform/images/building_2.png' %}" alt="logo">
-            <div>
-                <h2>City Prioritization</h2>
-                <span>Complaint System</span>
-            </div>
-        </div>
-
         <!-- 🔥 SEARCH FORM -->
         <form method="POST" class="search-section">
             {% csrf_token %}
@@ -96,5 +92,6 @@
 
 </div>
 
+{% include 'userform/footer.html' %}
 </body>
 </html>

@@ -6,8 +6,12 @@
     <meta charset="UTF-8">
     <title>Submit Complaint | City Prioritization</title>
     <link rel="stylesheet" href="{% static 'userform/complaint.css' %}">
+<link rel="stylesheet" href="{% static 'userform/navbar.css' %}">
+<link rel="stylesheet" href="{% static 'userform/footer.css' %}">
 </head>
 <body>
+
+{% include 'userform/navbar.html' %}
 
 <div class="form-container">
 
@@ -98,5 +102,6 @@
 
 </div>
 
+{% include 'userform/footer.html' %}
 </body>
 </html>
